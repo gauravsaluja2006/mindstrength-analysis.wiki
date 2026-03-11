@@ -51,3 +51,13 @@ Focus on:
 | Run the old and new systems side by side and migrate users gradually | Go-live without big-bang disruption or downtime |
 
 **Outcome:** New platform live, old system retired, with a clear path for future improvements.
+
+
+Main improvements (in plain terms)
+- Security: Logins and access controls are strengthened; sensitive data is encrypted; we move from simple numeric IDs to non-guessable IDs (e.g. UUIDs) so one user can’t access another’s data by changing a number in the URL.
+- Single backend: One backend instead of two (Sails + Nest) means one place to fix bugs, add features, and apply security updates.
+- Nothing truly deleted: Soft deletes and audit history so we can see who changed what and when, and recover if something is removed by mistake.
+- Faster, more stable releases: Automated tests and checks before each release reduce the chance of breaking existing functionality.
+- Content that works with AI: A content model and editor that support AI-assisted creation, editing, and suggestions without fighting the current JSON-only setup.
+- Unified frontend: One shared component set and design so all four apps feel like one product and are easier to update.
+- Documentation: Product and business-rules documentation so onboarding and testing are easier and less dependent on a few people.
