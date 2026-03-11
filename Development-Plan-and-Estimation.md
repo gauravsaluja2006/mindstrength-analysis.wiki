@@ -1,8 +1,4 @@
 
-Here’s a **single-page, 6‑month phase-wise development plan** you can paste into a doc or deck for your client.
-
----
-
 # MindStrength Platform — Development Plan & Estimate
 
 **Total duration: 6 months**
@@ -10,6 +6,13 @@ Here’s a **single-page, 6‑month phase-wise development plan** you can paste 
 ---
 
 ## Phase 1 — Foundation (Months 1–2)
+
+Focus on:
+- AI First structure to help accomodate our new AI related functionalities
+- A better editor to accomodate AI based capabilities (Doesn't have to be JSON. Can be HTML or MD editor content if we can use the pieces of content separately on IH)
+- Better Audits, Nothing gets permanently deleted from the system
+- Complete automation testing because currently having so many features it has become difficult to ensure every functionality is working fine without any bugs
+- Also need to build a complete documentation of the product, with all business rules and how to guides, so that no logic gets missed and also testing becomes easier for new people.
 
 | What we’ll do | What you get |
 |---------------|--------------|
@@ -24,6 +27,12 @@ Here’s a **single-page, 6‑month phase-wise development plan** you can paste 
 
 ## Phase 2 — User Experience & Content (Months 3–4)
 
+Focus on:
+- Better AI integration to help create initiatives and new content easily and also better
+- Have AI edit and suggest functionalities to improve existing content and assist content team
+- Consistent branding and design across all frontend products. Currently they are all different.
+- Figure out way to migrate existing content to newer format
+
 | What we’ll do | What you get |
 |---------------|--------------|
 | Bring all apps (IDC, Initiative Hub, User Management, SkyView) onto one consistent design | Same look and feel everywhere; easier for users to learn |
@@ -35,29 +44,10 @@ Here’s a **single-page, 6‑month phase-wise development plan** you can paste 
 
 ---
 
-## Phase 3 — Go-Live & Polish (Months 5–6)
+## Phase 3 — Still planning
 
 | What we’ll do | What you get |
 |---------------|--------------|
 | Run the old and new systems side by side and migrate users gradually | Go-live without big-bang disruption or downtime |
-| Final testing and performance tuning | A fast, stable platform at launch |
-| Basic reporting and analytics | Simple visibility into usage and value |
-| Documentation and handover | Your team can operate and support the system with confidence |
 
 **Outcome:** New platform live, old system retired, with a clear path for future improvements.
-
----
-
-## Summary
-
-| Phase | Duration | Focus |
-|-------|----------|--------|
-| 1 — Foundation | Months 1–2 | Security, stability, one system |
-| 2 — Experience & Content | Months 3–4 | Unified apps, content, quality |
-| 3 — Go-Live & Polish | Months 5–6 | Migration, launch, support |
-
-**Total: 6 months** — from kickoff to new platform live and old system phased out.
-
----
-
-You can copy this into Word, Google Docs, or a slide and adjust branding as needed. If you want it in a specific format (e.g. markdown file, or shorter for a one-slide summary), say how you’ll use it and I’ll adapt the wording and length.
